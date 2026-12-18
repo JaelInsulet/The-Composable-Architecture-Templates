@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Kind</key>
+	<string>Xcode.IDEFoundation.TextSubstitutionFileTemplateKind</string>
+	<key>SupportsSwiftPackage</key>
+	<true/>
+	<key>Description</key>
+	<string>Creates parent and child TCA features in separate folders and composes them with Scope.</string>
+	<key>Summary</key>
+	<string>TCA Parent + Child</string>
+	<key>SortOrder</key>
+	<string>3</string>
+	<key>Image</key>
+	<dict>
+		<key>FileTypeIcon</key>
+		<string>swift</string>
+	</dict>
+	<key>AllowedTypes</key>
+	<array>
+		<string>public.swift-source</string>
+	</array>
+	<key>Platforms</key>
+	<array/>
+	<key>DefaultCompletionName</key>
+	<string>Counter</string>
+	<key>MainTemplateFile</key>
+	<string>___FILEBASENAME___Feature/___FILEBASENAME___Feature.swift</string>
+	<key>Options</key>
+	<array>
+		<dict>
+			<key>Identifier</key>
+			<string>productName</string>
+			<key>Required</key>
+			<true/>
+			<key>Name</key>
+			<string>Feature Name:</string>
+			<key>Description</key>
+			<string>Base name. Counter creates CounterFeature and CounterChildFeature.</string>
+			<key>Type</key>
+			<string>text</string>
+			<key>Default</key>
+			<string>Counter</string>
+			<key>NotPersisted</key>
+			<true/>
+		</dict>
+	</array>
+</dict>
+</plist>
